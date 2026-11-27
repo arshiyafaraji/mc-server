@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MC Server — سرور ماینکرافت</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <span class="brand-dot"></span>
+      MC Server
+    </a>
+    <nav class="nav-links">
+      <a href="#features">امکانات</a>
+      <a href="#store">فروشگاه</a>
+      <a href="#rules">قوانین</a>
+      <a href="#" class="nav-cta">اتصال</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        آنلاین · ۲۴ ساعته
+      </div>
+      <h1>
+        یک سرور ماینکرافت<br>
+        که <em>دوستش خواهی داشت</em>
+      </h1>
+      <p class="hero-desc">
+        بدون شلوغی، بدون لگ، بدون تبلیغ. فقط یک تجربه تمیز و آرام برای کسانی که می‌خوان لذت ببرن.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#store" class="btn btn-primary">شروع کن</a>
+        <a href="#" class="btn btn-ghost">دیسکورد</a>
+      </div>
+
+      <div class="ip-box">
+        <div style="flex:1;">
+          <div class="ip-box-label">آدرس سرور</div>
+          <code class="ip-box-code" id="ipText">play.mcserver.ir</code>
+        </div>
+        <button class="ip-box-btn" id="ipBtn">کپی</button>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-label">وضعیت سرور</span>
+          <span class="vc-status">آنلاین</span>
+        </div>
+        <div class="vc-value" id="playerCount">۴۲ <small>/ ۱۰۰ بازیکن</small></div>
+        <div class="vc-bar">
+          <div class="vc-bar-fill" id="playerBar" style="width:42%"></div>
+        </div>
+      </div>
+
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-label">آپتایم</span>
+        </div>
+        <div class="vc-value">۹۹.۹<small>٪</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sect" id="features">
+  <div class="sect-inner">
+    <div class="sect-head reveal">
+      <div class="sect-label">امکانات</div>
+      <h2 class="sect-title">هر چیزی که لازم داری، بدون هیچ چیز اضافه</h2>
+      <p class="sect-desc">ما روی چیزهایی تمرکز کردیم که واقعاً مهمن.</p>
+    </div>
+
+    <div class="features reveal">
+      <div class="feat">
+        <div class="feat-icon">⚔️</div>
+        <h3>PvP متعادل</h3>
+        <p>مبارزات عادلانه با سیستم رتبه‌بندی دقیق و آرناهای ساده.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">🏠</div>
+        <h3>محافظت از زمین</h3>
+        <p>زمینت رو Claim کن و بدون نگرانی بساز.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">💰</div>
+        <h3>اقتصاد ساده</h3>
+        <p>خرید و فروش آسون بدون پیچیدگی.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">🎁</div>
+        <h3>رویداد هفتگی</h3>
+        <p>هر هفته یک رویداد جدید با جوایز.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">🛡️</div>
+        <h3>آنتی‌چیت</h3>
+        <p>بازی تمیز و عادلانه برای همه.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">⚡</div>
+        <h3>بدون لگ</h3>
+        <p>سرور قدرتمند با تجربه‌ای روان.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORE -->
+<section class="sect" id="store">
+  <div class="sect-inner">
+    <div class="sect-head reveal">
+      <div class="sect-label">فروشگاه</div>
+      <h2 class="sect-title">پلن‌های ساده و شفاف</h2>
+      <p class="sect-desc">بدون هزینه پنهان، بدون پیچیدگی.</p>
+    </div>
+
+    <div class="store reveal">
+      <div class="tier">
+        <div class="tier-name">VIP</div>
+        <div class="tier-price">۵۰,۰۰۰ <small>تومان</small></div>
+        <div class="tier-sub">شروع یک تجربه بهتر</div>
+        <ul class="tier-list">
+          <li>کیت VIP</li>
+          <li>رنگ چت</li>
+          <li>۲ خانه اضافه</li>
+          <li>دسترسی /fly</li>
+        </ul>
+        <a href="#" class="tier-btn">انتخاب VIP</a>
+      </div>
+
+      <div class="tier featured">
+        <span class="tier-flag">محبوب</span>
+        <div class="tier-name">MVP</div>
+        <div class="tier-price">۱۰۰,۰۰۰ <small>تومان</small></div>
+        <div class="tier-sub">تجربه کامل و حرفه‌ای</div>
+        <ul class="tier-list">
+          <li>همه امکانات VIP</li>
+          <li>کیت MVP</li>
+          <li>۵ خانه اضافه</li>
+          <li>دسترسی /heal و /feed</li>
+        </ul>
+        <a href="#" class="tier-btn">انتخاب MVP</a>
+      </div>
+
+      <div class="tier">
+        <div class="tier-name">LEGEND</div>
+        <div class="tier-price">۲۰۰,۰۰۰ <small>تومان</small></div>
+        <div class="tier-sub">برای کسانی که همه چیز می‌خوان</div>
+        <ul class="tier-list">
+          <li>همه امکانات MVP</li>
+          <li>کیت LEGEND</li>
+          <li>۱۰ خانه اضافه</li>
+          <li>دسترسی کامل</li>
+        </ul>
+        <a href="#" class="tier-btn">انتخاب LEGEND</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="sect" id="rules">
+  <div class="sect-inner">
+    <div class="sect-head reveal">
+      <div class="sect-label">قوانین</div>
+      <h2 class="sect-title">چند قانون ساده برای همه</h2>
+      <p class="sect-desc">رعایتشون کن تا همه لذت ببریم.</p>
+    </div>
+
+    <div class="rules reveal">
+      <div class="rule">
+        <span class="rule-num">۰۱</span>
+        <span class="rule-text">استفاده از چیت، هک یا ماکرو ممنوع است.</span>
+      </div>
+      <div class="rule">
+        <span class="rule-num">۰۲</span>
+        <span class="rule-text">بی‌احترامی به دیگر بازیکنان ممنوع است.</span>
+      </div>
+      <div class="rule">
+        <span class="rule-num">۰۳</span>
+        <span class="rule-text">تخریب ساختمان دیگران ممنوع است.</span>
+      </div>
+      <div class="rule">
+        <span class="rule-num">۰۴</span>
+        <span class="rule-text">تبلیغ سرورهای دیگر ممنوع است.</span>
+      </div>
+      <div class="rule">
+        <span class="rule-num">۰۵</span>
+        <span class="rule-text">اسپم کردن در چت ممنوع است.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sect">
+  <div class="sect-inner">
+    <div class="cta reveal">
+      <h2>خوشحال می‌شیم ببینیمت</h2>
+      <p>همین حالا وصل شو. بدون هیچ دردسری.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-primary">اتصال به سرور</a>
+        <a href="#" class="btn btn-ghost">ورود به دیسکورد</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <span class="brand-dot"></span>
+      MC Server
+    </div>
+    <nav class="foot-links">
+      <a href="#features">امکانات</a>
+      <a href="#store">فروشگاه</a>
+      <a href="#rules">قوانین</a>
+      <a href="#">دیسکورد</a>
+    </nav>
+    <div class="foot-copy">© ۲۰۲۵ MC Server</div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
